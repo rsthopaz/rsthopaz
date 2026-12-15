@@ -56,7 +56,7 @@
   height="493"
   alt="s-l1600"
   src="https://github.com/user-attachments/assets/a78ba814-dfdb-4dd8-a799-727736a97504"
-  style="width: 496px; height: 520px; object-fit: cover;"
+  style="width: 396px; height: 520px; object-fit: cover;"
 />
 
 ### Duolingo
