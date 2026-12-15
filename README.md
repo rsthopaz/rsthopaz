@@ -3,14 +3,14 @@
 <img width="336" height="336" alt="closing eyes" src="https://github.com/user-attachments/assets/e35895e1-6a3c-4a89-8f11-d484ed8bda38" />
 
 ## God please help me 😭🙏
-<p align="center">
+
   <img
     src="https://raw.githubusercontent.com/rsthopaz/rsthopaz/main/anime-stress.gif"
-    width="498"
+    width="398"
     alt="Anime Stress"
   />
-</p>
-### Say wallahi
+  
+## Say wallahi
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) 
 ![MERN](https://img.shields.io/badge/MERN-3C873A?style=flat&logo=mongodb&logoColor=white) 
