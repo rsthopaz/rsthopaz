@@ -1,9 +1,10 @@
-# No, I hate Blockchain
-# Why? my mom told me to
+# No, I hate Bwockchain. I dont want to be bwockchayn engyneww //>,<//
+
+<img width="336" height="336" alt="shy" src="https://github.com/user-attachments/assets/95a361d9-c425-424b-ba39-6268a4486d7c" />
 
 ## God please help me 😭🙏
 
-<img width="436" height="436" alt="Higuruma Hiromi icon" src="https://github.com/user-attachments/assets/813017d4-b4cc-4fb6-8292-cdfb10579f5d" />
+<img width="336" height="336" alt="Higuruma Hiromi icon" src="https://github.com/user-attachments/assets/813017d4-b4cc-4fb6-8292-cdfb10579f5d" />
 
 
 ### Say wallahi
